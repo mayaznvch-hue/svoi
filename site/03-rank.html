@@ -1,0 +1,37 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>СВОИ – 03 RANK</title><link rel="stylesheet" href="base.css">
+<style>
+:root{--acc:#d4ff3a}
+body{background:#0a0a0a;color:#f2f2f2;overflow-x:hidden}
+nav{display:flex;justify-content:space-between;align-items:center;padding:22px 36px}
+nav b{font-weight:800;font-size:18px;letter-spacing:-.02em}
+nav .cap{color:#7a7a7a}
+.hero{position:relative;min-height:calc(100vh - 70px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:40px;padding:0 36px 48px}
+.num{font-weight:800;font-size:clamp(220px,34vw,560px);line-height:.8;letter-spacing:-.06em;color:#f2f2f2;align-self:center}
+.num sup{font-size:.16em;letter-spacing:0;color:var(--acc);vertical-align:top;position:relative;top:.5em;margin-right:.08em;font-weight:600}
+.side{padding-bottom:10px}
+.side .cap{color:#7a7a7a}
+h1{margin-top:16px;font-weight:800;font-size:clamp(34px,3.6vw,58px);line-height:1;letter-spacing:-.035em;max-width:560px}
+.board{margin-top:34px;border-top:1px solid #222;max-width:520px}
+.board div{display:grid;grid-template-columns:40px 1fr auto;padding:12px 0;border-bottom:1px solid #1c1c1c;font-size:14px;color:#9a9a9a}
+.board div.me{color:#0a0a0a;background:var(--acc);padding-left:10px;padding-right:10px;margin:0 -10px}
+.btn{display:inline-block;margin-top:32px;border:1px solid #f2f2f2;padding:14px 24px;border-radius:999px;font-size:14px;font-weight:600;transition:background .3s,color .3s}
+.btn:hover{background:#f2f2f2;color:#0a0a0a}
+@media(max-width:820px){nav{padding:18px 20px}.hero{grid-template-columns:minmax(0,1fr);padding:10px 20px 48px;gap:20px}.num{font-size:44vw}h1{font-size:32px}nav .cap{display:none}.board div.me{margin:0 -8px;padding-left:8px;padding-right:8px}}
+</style></head><body>
+<nav><b>СВОИ</b><span class="cap">Рейтинг гостей · Кочевники</span></nav>
+<section class="hero">
+ <div class="num rise d1"><sup>#</sup>07</div>
+ <div class="side">
+  <div class="cap rise d1">Твоё место в клубе</div>
+  <h1 class="rise d2">Чем чаще приходишь – тем проще войти.</h1>
+  <div class="board mono rise d3">
+   <div><span>05</span><span>@masha.k</span><span>31</span></div>
+   <div><span>06</span><span>@dnb_lev</span><span>27</span></div>
+   <div class="me"><span>07</span><span>@vanya</span><span>23</span></div>
+   <div><span>08</span><span>@alis</span><span>22</span></div>
+  </div>
+  <a class="btn rise d4" href="#">Узнать свой ранг</a>
+ </div>
+</section>
+</body></html>

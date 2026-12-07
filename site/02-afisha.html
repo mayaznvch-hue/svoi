@@ -1,0 +1,35 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>СВОИ – 02 AFISHA</title><link rel="stylesheet" href="base.css">
+<style>
+body{background:#000;color:#fff}
+nav{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:20px 32px}
+nav .l{display:flex;gap:26px}nav .r{justify-self:end}
+nav b{font-weight:800;letter-spacing:.32em;font-size:13px}
+nav a{color:#8a8a8a;transition:color .25s}nav a:hover,nav a.on{color:#fff}
+.wrap{padding:9vh 32px 40px;display:grid;grid-template-columns:320px 1fr;gap:48px;min-height:calc(100vh - 60px)}
+.intro .cap{color:#8a8a8a}
+.intro p{margin-top:18px;font-size:15px;line-height:1.55;color:#cfcfcf;max-width:280px}
+.intro .count{margin-top:48px;font-size:12px;color:#8a8a8a}
+.list{border-top:1px solid #222}
+.row{display:grid;grid-template-columns:110px 1fr 220px 120px;align-items:baseline;gap:20px;padding:22px 0;border-bottom:1px solid #222;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.row:hover{padding-left:14px}
+.row:hover .title{color:#fff}
+.date{font-size:12px;color:#8a8a8a;white-space:nowrap}
+.title{font-weight:800;font-size:clamp(26px,3.4vw,52px);letter-spacing:-.03em;word-spacing:.12em;line-height:1;color:#d6d6d6;transition:color .25s}
+.venue{font-size:12px;color:#8a8a8a}
+.buy{justify-self:end;font-size:11px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid #fff;padding-bottom:3px}
+.buy.out{color:#8a8a8a;border-color:#8a8a8a;text-decoration:line-through}
+@media(max-width:820px){nav{grid-template-columns:auto 1fr;padding:18px 20px}nav .l{display:none}.wrap{grid-template-columns:1fr;padding:32px 20px;gap:36px}.row{grid-template-columns:1fr auto;gap:6px 12px;padding:18px 0}.date{grid-column:1/-1}.venue{grid-column:1}.buy{grid-row:3;grid-column:2}.title{grid-column:1/-1}}
+</style></head><body>
+<nav><div class="l cap"><a class="on" href="#">Афиша</a><a href="#">Клубы</a><a href="#">Рейтинг</a></div><b>СВОИ</b><div class="r cap"><a href="#">Войти</a></div></nav>
+<section class="wrap">
+ <div class="intro rise d1"><div class="cap">Москва / неделя 50</div><p>Вечеринки, которые мы бы посоветовали друзьям. Без рекламы ради рекламы: в афишу попадают только площадки, куда люди возвращаются.</p><div class="count mono">05 событий · 04 площадки</div></div>
+ <div class="list">
+  <a class="row rise d1" href="#"><span class="date mono">ПТ 11.12 – 23:00</span><span class="title">KOCHEVNIKI NIGHT</span><span class="venue cap">Кочевники</span><span class="buy">Билет</span></a>
+  <a class="row rise d2" href="#"><span class="date mono">СБ 12.12 – 00:00</span><span class="title">LOW END THEORY</span><span class="venue cap">Площадка 02</span><span class="buy">Билет</span></a>
+  <a class="row rise d2" href="#"><span class="date mono">СБ 12.12 – 23:30</span><span class="title">DUST / 4 HOURS</span><span class="venue cap">Площадка 03</span><span class="buy out">Sold out</span></a>
+  <a class="row rise d3" href="#"><span class="date mono">ВС 13.12 – 18:00</span><span class="title">SUNDAY DAY RAVE</span><span class="venue cap">Площадка 04</span><span class="buy">Билет</span></a>
+  <a class="row rise d4" href="#"><span class="date mono">ПТ 18.12 – 23:00</span><span class="title">CLOSED · RANK 10+</span><span class="venue cap">Кочевники</span><span class="buy">По рангу</span></a>
+ </div>
+</section>
+</body></html>
