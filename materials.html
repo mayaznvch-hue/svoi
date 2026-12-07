@@ -1,0 +1,56 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>СВОИ – стартап</title><link rel="stylesheet" href="site/base.css">
+<style>
+body{background:#000;color:#fff}
+.wrap{max-width:1200px;margin:0 auto;padding:28px 28px 90px}
+nav{display:flex;justify-content:space-between;color:#8a8a8a}
+nav b{color:#fff;font-weight:800;letter-spacing:.3em;font-size:13px}
+h1{font-weight:800;font-size:clamp(56px,11vw,170px);line-height:.9;letter-spacing:-.05em;margin:12vh 0 22px}
+h1 span{color:#d4ff3a}
+.lead{font-size:19px;line-height:1.5;color:#bdbdbd;max-width:560px}
+h2{margin:90px 0 18px;color:#8a8a8a}
+.list{border-top:1px solid #222}
+.list a{display:grid;grid-template-columns:60px 1fr auto;align-items:baseline;gap:16px;padding:22px 0;border-bottom:1px solid #222;transition:padding .35s cubic-bezier(.2,.7,.2,1)}
+.list a:hover{padding-left:12px}
+.list .t{font-weight:800;font-size:clamp(24px,3.4vw,44px);letter-spacing:-.03em;line-height:1.05}
+.list .n,.list .k{color:#8a8a8a}
+.pics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pics img{width:100%;display:block;border-radius:6px;background:#111}
+.pics a.av img{aspect-ratio:1;object-fit:cover}
+footer{margin-top:90px;color:#5a5a5a}
+@media(max-width:700px){.wrap{padding:20px 20px 70px}.list a{grid-template-columns:36px 1fr;}.list .k{grid-column:2}}
+</style></head><body><div class="wrap">
+<nav class="cap"><b>СВОИ</b><span>Черновик · декабрь 2026</span></nav>
+<h1 class="rise d1">Свои<span>.</span></h1>
+<p class="lead rise d2">Пропуск тусовщика: один QR – это билет, история визитов и рейтинг в каждом клубе. Чем чаще ходишь, тем проще войти. Старт – Кочевники.</p>
+
+<h2 class="cap">Видение</h2>
+<div class="list"><a href="vision.html"><span class="n mono">00</span><span class="t">Видение, ответы на вопросы, план на 30 дней</span><span class="k cap">Читать</span></a></div>
+
+<h2 class="cap">Сайт · 5 вариантов первого экрана</h2>
+<div class="list">
+ <a href="site/01-pass.html"><span class="n mono">01</span><span class="t">Пропуск</span><span class="k cap">Светлый · карточка QR</span></a>
+ <a href="site/02-afisha.html"><span class="n mono">02</span><span class="t">Афиша</span><span class="k cap">Чёрный · список</span></a>
+ <a href="site/03-rank.html"><span class="n mono">03</span><span class="t">Ранг</span><span class="k cap">#07 · топ гостей</span></a>
+ <a href="site/04-history.html"><span class="n mono">04</span><span class="t">История</span><span class="k cap">Год в календаре</span></a>
+ <a href="site/05-door.html"><span class="n mono">05</span><span class="t">Вход</span><span class="k cap">Не в списке / Свои</span></a>
+</div>
+
+<h2 class="cap">Оформление канала</h2>
+<div class="pics">
+ <a class="av" href="channel/avatar.png"><img src="channel/avatar.png" alt="Аватар" loading="lazy"></a>
+ <a href="channel/cover.png"><img src="channel/cover.png" alt="Обложка" loading="lazy"></a>
+ <a href="channel/post-event.png"><img src="channel/post-event.png" alt="Пост афиша" loading="lazy"></a>
+ <a href="channel/post-rank.png"><img src="channel/post-rank.png" alt="Пост рейтинг" loading="lazy"></a>
+</div>
+
+<h2 class="cap">Telegram-бот · MVP</h2>
+<div class="list">
+ <a href="files/README.md"><span class="n mono">B1</span><span class="t">Как запустить</span><span class="k cap">README</span></a>
+ <a href="files/bot.py"><span class="n mono">B2</span><span class="t">bot.py</span><span class="k cap">aiogram 3.34</span></a>
+ <a href="files/core.py"><span class="n mono">B3</span><span class="t">core.py</span><span class="k cap">Билеты, скан, рейтинги</span></a>
+ <a href="https://t.me/tusa_dzhusa_bot"><span class="n mono">B0</span><span class="t">Открыть бота @tusa_dzhusa_bot</span><span class="k cap">Telegram</span></a>
+ <a href="files/svoi_startup.zip"><span class="n mono">ZIP</span><span class="t">Скачать всё</span><span class="k cap">Архив</span></a>
+</div>
+<footer class="cap">СВОИ · рабочее название</footer>
+</div></body></html>
