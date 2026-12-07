@@ -15,8 +15,20 @@ from aiogram.types import BufferedInputFile, CallbackQuery, InlineKeyboardButton
 
 from core import Store
 
+def _load_env():
+    f = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".env")
+    if os.path.exists(f):
+        for line in open(f, encoding="utf-8"):
+            if "=" in line and not line.startswith("#"):
+                k, v = line.strip().split("=", 1)
+                os.environ.setdefault(k, v)
+
+
+_load_env()
 TOKEN = os.environ.get("BOT_TOKEN", "")
 ADMINS = {int(x) for x in os.environ.get("ADMIN_IDS", "").split(",") if x.strip()}
+ADMIN_USERNAMES = {x.strip().lstrip("@").lower() for x in os.environ.get("ADMIN_USERNAMES", "").split(",") if x.strip()}
+SITE_URL = os.environ.get("SITE_URL", "")
 st = Store(os.environ.get("DB_PATH", "svoi.db"))
 dp = Dispatcher()
 BOT_USERNAME = ""
@@ -47,6 +59,14 @@ def qr_png(data: str) -> bytes:
 async def start(m: Message, command: CommandObject):
     st.touch_user(m.from_user.id, m.from_user.full_name, m.from_user.username)
     arg = command.args or ""
+    un = (m.from_user.username or "").lower()
+    if un in ADMIN_USERNAMES and m.from_user.id not in ADMINS:
+        ADMINS.add(m.from_user.id)
+        for cl in st.clubs():
+            st.add_staff(cl["id"], m.from_user.id)
+        await m.answer("Привет! Ты админ бота СВОИ: можешь добавлять вечеринки (/addevent), "
+                       "охрану (/addstaff) и сам сканировать билеты всех клубов."
+                       + (f"\n\nВсё по стартапу – видение, макеты сайта, канал: {SITE_URL}" if SITE_URL else ""))
     if arg.startswith("ci_"):
         ok, text = st.check_in(arg[3:], m.from_user.id)
         await m.answer(text if ok else "⛔ " + text)
@@ -182,7 +202,12 @@ async def myid(m: Message):
 async def main():
     global BOT_USERNAME
     from aiogram.client.default import DefaultBotProperties
-    bot = Bot(TOKEN, default=DefaultBotProperties(parse_mode="HTML"))
+    proxy = os.environ.get("TG_PROXY")
+    session = None
+    if proxy:
+        from aiogram.client.session.aiohttp import AiohttpSession
+        session = AiohttpSession(proxy=proxy)
+    bot = Bot(TOKEN, session=session, default=DefaultBotProperties(parse_mode="HTML"))
     BOT_USERNAME = (await bot.get_me()).username
     await dp.start_polling(bot)
 
