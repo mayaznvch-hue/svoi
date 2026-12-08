@@ -12,7 +12,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Кобальтовый первый экран",
-"type": "Unbounded, широкий",
+"type": "Roboto Black",
 "idx": 2
 },
 {
@@ -20,7 +20,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Ночной синий",
-"type": "Dela Gothic",
+"type": "Rubik Mono, капс",
 "idx": 3
 },
 {
@@ -28,7 +28,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Бледно-голубой",
-"type": "Playfair, журнальный",
+"type": "Inter Tight, капс",
 "idx": 4
 },
 {
@@ -36,7 +36,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Белый + чёрный + кобальт",
-"type": "Rubik Mono, капс",
+"type": "Roboto Light, крупный",
 "idx": 5
 },
 {
@@ -44,7 +44,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Хром + кобальт",
-"type": "Unbounded Light",
+"type": "Inter Tight, строчные",
 "idx": 6
 },
 {
@@ -52,7 +52,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Кремовый + кобальт",
-"type": "Oswald, сжатый капс",
+"type": "Roboto Black, капс",
 "idx": 7
 },
 {
@@ -60,7 +60,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Монохром кобальт",
-"type": "Russo One, спорт",
+"type": "Rubik Mono + Roboto",
 "idx": 8
 },
 {
@@ -68,7 +68,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Небо + тёмно-синий",
-"type": "Alumni Sans, афишный",
+"type": "Inter Tight, разрядка",
 "idx": 9
 },
 {
@@ -76,7 +76,7 @@
 "brand": "СВОИ",
 "fam": "Кобальт",
 "scheme": "Чёрный + электрик",
-"type": "Tektur, техно",
+"type": "Roboto Bold, наклон",
 "idx": 10
 },
 {
@@ -84,7 +84,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Хром + коралл (как реф)",
-"type": "Playfair, журнальный",
+"type": "Inter Tight, капс",
 "idx": 11
 },
 {
@@ -92,7 +92,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Коралловый первый экран",
-"type": "Rubik Mono, капс",
+"type": "Roboto Light, крупный",
 "idx": 12
 },
 {
@@ -100,7 +100,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Ночь + коралл",
-"type": "Unbounded Light",
+"type": "Inter Tight, строчные",
 "idx": 13
 },
 {
@@ -108,7 +108,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Персик + коралл",
-"type": "Oswald, сжатый капс",
+"type": "Roboto Black, капс",
 "idx": 14
 },
 {
@@ -116,7 +116,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Белый + коралловые блоки",
-"type": "Russo One, спорт",
+"type": "Rubik Mono + Roboto",
 "idx": 15
 },
 {
@@ -124,7 +124,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Крем + красный",
-"type": "Alumni Sans, афишный",
+"type": "Inter Tight, разрядка",
 "idx": 16
 },
 {
@@ -132,7 +132,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Монохром коралл",
-"type": "Tektur, техно",
+"type": "Roboto Bold, наклон",
 "idx": 17
 },
 {
@@ -148,7 +148,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Шоколад + коралл",
-"type": "Unbounded, широкий",
+"type": "Roboto Black",
 "idx": 19
 },
 {
@@ -156,7 +156,7 @@
 "brand": "СВОИ",
 "fam": "Коралл",
 "scheme": "Apple-серый + коралловая афиша",
-"type": "Dela Gothic",
+"type": "Rubik Mono, капс",
 "idx": 20
 },
 {
@@ -164,7 +164,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Светлый + кобальт",
-"type": "Unbounded Light",
+"type": "Inter Tight, строчные",
 "idx": 1
 },
 {
@@ -172,7 +172,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Кобальтовый первый экран",
-"type": "Oswald, сжатый капс",
+"type": "Roboto Black, капс",
 "idx": 2
 },
 {
@@ -180,7 +180,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Ночной синий",
-"type": "Russo One, спорт",
+"type": "Rubik Mono + Roboto",
 "idx": 3
 },
 {
@@ -188,7 +188,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Бледно-голубой",
-"type": "Alumni Sans, афишный",
+"type": "Inter Tight, разрядка",
 "idx": 4
 },
 {
@@ -196,7 +196,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Белый + чёрный + кобальт",
-"type": "Tektur, техно",
+"type": "Roboto Bold, наклон",
 "idx": 5
 },
 {
@@ -212,7 +212,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Кремовый + кобальт",
-"type": "Unbounded, широкий",
+"type": "Roboto Black",
 "idx": 7
 },
 {
@@ -220,7 +220,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Монохром кобальт",
-"type": "Dela Gothic",
+"type": "Rubik Mono, капс",
 "idx": 8
 },
 {
@@ -228,7 +228,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Небо + тёмно-синий",
-"type": "Playfair, журнальный",
+"type": "Inter Tight, капс",
 "idx": 9
 },
 {
@@ -236,7 +236,7 @@
 "brand": "VOICE",
 "fam": "Кобальт",
 "scheme": "Чёрный + электрик",
-"type": "Rubik Mono, капс",
+"type": "Roboto Light, крупный",
 "idx": 10
 },
 {
@@ -244,7 +244,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Хром + коралл (как реф)",
-"type": "Alumni Sans, афишный",
+"type": "Inter Tight, разрядка",
 "idx": 11
 },
 {
@@ -252,7 +252,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Коралловый первый экран",
-"type": "Tektur, техно",
+"type": "Roboto Bold, наклон",
 "idx": 12
 },
 {
@@ -268,7 +268,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Персик + коралл",
-"type": "Unbounded, широкий",
+"type": "Roboto Black",
 "idx": 14
 },
 {
@@ -276,7 +276,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Белый + коралловые блоки",
-"type": "Dela Gothic",
+"type": "Rubik Mono, капс",
 "idx": 15
 },
 {
@@ -284,7 +284,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Крем + красный",
-"type": "Playfair, журнальный",
+"type": "Inter Tight, капс",
 "idx": 16
 },
 {
@@ -292,7 +292,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Монохром коралл",
-"type": "Rubik Mono, капс",
+"type": "Roboto Light, крупный",
 "idx": 17
 },
 {
@@ -300,7 +300,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Пудровый + оранжево-красный",
-"type": "Unbounded Light",
+"type": "Inter Tight, строчные",
 "idx": 18
 },
 {
@@ -308,7 +308,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Шоколад + коралл",
-"type": "Oswald, сжатый капс",
+"type": "Roboto Black, капс",
 "idx": 19
 },
 {
@@ -316,7 +316,7 @@
 "brand": "VOICE",
 "fam": "Коралл",
 "scheme": "Apple-серый + коралловая афиша",
-"type": "Russo One, спорт",
+"type": "Rubik Mono + Roboto",
 "idx": 20
 }
 ]
