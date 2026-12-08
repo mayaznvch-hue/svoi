@@ -1,0 +1,322 @@
+[
+{
+"slug": "svoi-01",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Светлый + кобальт",
+"type": "Inter Tight, плотный",
+"idx": 1
+},
+{
+"slug": "svoi-02",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Кобальтовый первый экран",
+"type": "Unbounded, широкий",
+"idx": 2
+},
+{
+"slug": "svoi-03",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Ночной синий",
+"type": "Dela Gothic",
+"idx": 3
+},
+{
+"slug": "svoi-04",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Бледно-голубой",
+"type": "Playfair, журнальный",
+"idx": 4
+},
+{
+"slug": "svoi-05",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Белый + чёрный + кобальт",
+"type": "Rubik Mono, капс",
+"idx": 5
+},
+{
+"slug": "svoi-06",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Хром + кобальт",
+"type": "Unbounded Light",
+"idx": 6
+},
+{
+"slug": "svoi-07",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Кремовый + кобальт",
+"type": "Oswald, сжатый капс",
+"idx": 7
+},
+{
+"slug": "svoi-08",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Монохром кобальт",
+"type": "Russo One, спорт",
+"idx": 8
+},
+{
+"slug": "svoi-09",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Небо + тёмно-синий",
+"type": "Alumni Sans, афишный",
+"idx": 9
+},
+{
+"slug": "svoi-10",
+"brand": "СВОИ",
+"fam": "Кобальт",
+"scheme": "Чёрный + электрик",
+"type": "Tektur, техно",
+"idx": 10
+},
+{
+"slug": "svoi-11",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Хром + коралл (как реф)",
+"type": "Playfair, журнальный",
+"idx": 11
+},
+{
+"slug": "svoi-12",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Коралловый первый экран",
+"type": "Rubik Mono, капс",
+"idx": 12
+},
+{
+"slug": "svoi-13",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Ночь + коралл",
+"type": "Unbounded Light",
+"idx": 13
+},
+{
+"slug": "svoi-14",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Персик + коралл",
+"type": "Oswald, сжатый капс",
+"idx": 14
+},
+{
+"slug": "svoi-15",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Белый + коралловые блоки",
+"type": "Russo One, спорт",
+"idx": 15
+},
+{
+"slug": "svoi-16",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Крем + красный",
+"type": "Alumni Sans, афишный",
+"idx": 16
+},
+{
+"slug": "svoi-17",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Монохром коралл",
+"type": "Tektur, техно",
+"idx": 17
+},
+{
+"slug": "svoi-18",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Пудровый + оранжево-красный",
+"type": "Inter Tight, плотный",
+"idx": 18
+},
+{
+"slug": "svoi-19",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Шоколад + коралл",
+"type": "Unbounded, широкий",
+"idx": 19
+},
+{
+"slug": "svoi-20",
+"brand": "СВОИ",
+"fam": "Коралл",
+"scheme": "Apple-серый + коралловая афиша",
+"type": "Dela Gothic",
+"idx": 20
+},
+{
+"slug": "voice-01",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Светлый + кобальт",
+"type": "Unbounded Light",
+"idx": 1
+},
+{
+"slug": "voice-02",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Кобальтовый первый экран",
+"type": "Oswald, сжатый капс",
+"idx": 2
+},
+{
+"slug": "voice-03",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Ночной синий",
+"type": "Russo One, спорт",
+"idx": 3
+},
+{
+"slug": "voice-04",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Бледно-голубой",
+"type": "Alumni Sans, афишный",
+"idx": 4
+},
+{
+"slug": "voice-05",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Белый + чёрный + кобальт",
+"type": "Tektur, техно",
+"idx": 5
+},
+{
+"slug": "voice-06",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Хром + кобальт",
+"type": "Inter Tight, плотный",
+"idx": 6
+},
+{
+"slug": "voice-07",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Кремовый + кобальт",
+"type": "Unbounded, широкий",
+"idx": 7
+},
+{
+"slug": "voice-08",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Монохром кобальт",
+"type": "Dela Gothic",
+"idx": 8
+},
+{
+"slug": "voice-09",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Небо + тёмно-синий",
+"type": "Playfair, журнальный",
+"idx": 9
+},
+{
+"slug": "voice-10",
+"brand": "VOICE",
+"fam": "Кобальт",
+"scheme": "Чёрный + электрик",
+"type": "Rubik Mono, капс",
+"idx": 10
+},
+{
+"slug": "voice-11",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Хром + коралл (как реф)",
+"type": "Alumni Sans, афишный",
+"idx": 11
+},
+{
+"slug": "voice-12",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Коралловый первый экран",
+"type": "Tektur, техно",
+"idx": 12
+},
+{
+"slug": "voice-13",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Ночь + коралл",
+"type": "Inter Tight, плотный",
+"idx": 13
+},
+{
+"slug": "voice-14",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Персик + коралл",
+"type": "Unbounded, широкий",
+"idx": 14
+},
+{
+"slug": "voice-15",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Белый + коралловые блоки",
+"type": "Dela Gothic",
+"idx": 15
+},
+{
+"slug": "voice-16",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Крем + красный",
+"type": "Playfair, журнальный",
+"idx": 16
+},
+{
+"slug": "voice-17",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Монохром коралл",
+"type": "Rubik Mono, капс",
+"idx": 17
+},
+{
+"slug": "voice-18",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Пудровый + оранжево-красный",
+"type": "Unbounded Light",
+"idx": 18
+},
+{
+"slug": "voice-19",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Шоколад + коралл",
+"type": "Oswald, сжатый капс",
+"idx": 19
+},
+{
+"slug": "voice-20",
+"brand": "VOICE",
+"fam": "Коралл",
+"scheme": "Apple-серый + коралловая афиша",
+"type": "Russo One, спорт",
+"idx": 20
+}
+]
