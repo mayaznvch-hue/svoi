@@ -1,0 +1,106 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KRUG 01 – Кольцо · брендбук</title><link rel="icon" href="avatar.png"><link rel="stylesheet" href="../../site/base.css">
+<style>@font-face{font-family:"RB";src:url(../../v/fonts/roboto-latin-300.woff2) format("woff2");font-weight:300;font-display:swap}@font-face{font-family:"RB";src:url(../../v/fonts/roboto-cyrillic-300.woff2) format("woff2");font-weight:300;unicode-range:U+0400-04FF;font-display:swap}@font-face{font-family:"RB";src:url(../../v/fonts/roboto-latin-700.woff2) format("woff2");font-weight:700;font-display:swap}@font-face{font-family:"RB";src:url(../../v/fonts/roboto-cyrillic-700.woff2) format("woff2");font-weight:700;unicode-range:U+0400-04FF;font-display:swap}@font-face{font-family:"RB";src:url(../../v/fonts/roboto-latin-900.woff2) format("woff2");font-weight:900;font-display:swap}@font-face{font-family:"RB";src:url(../../v/fonts/roboto-cyrillic-900.woff2) format("woff2");font-weight:900;unicode-range:U+0400-04FF;font-display:swap}@font-face{font-family:"RMONO";src:url(../../v/fonts/rubik-mono-one-latin-400.woff2) format("woff2");font-weight:400;font-display:swap}@font-face{font-family:"RMONO";src:url(../../v/fonts/rubik-mono-one-cyrillic-400.woff2) format("woff2");font-weight:400;unicode-range:U+0400-04FF;font-display:swap}.lock{display:inline-flex;align-items:center;gap:calc(22px*var(--s))}.lock .lm{width:calc(96px*var(--s));height:calc(96px*var(--s));flex:none;display:block}.lock .lm svg{width:100%;height:100%;display:block}.lock .wm{font-size:calc(104px*var(--s));line-height:1;white-space:nowrap}
+:root{--pri:#2f45d6;--on:#ffffff;--base:#f3f2ed;--ink:#111111;--acc:#2f45d6}
+body{background:#f5f5f7;color:#0a0a0a}
+.w{max-width:1280px;margin:0 auto;padding:0 max(20px,env(safe-area-inset-left))}
+.top{display:flex;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px;gap:16px}
+.top a,.top span{font:600 11px IT,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.hero{background:var(--pri);color:var(--on);min-height:min(78vh,780px);min-height:min(78svh,780px);display:flex;flex-direction:column;justify-content:space-between}
+.hero .top a,.hero .top span{color:var(--on);opacity:.8}
+.hero .mid{display:flex;align-items:center;justify-content:center;padding:40px 0}
+.hero .bot{display:flex;justify-content:space-between;align-items:flex-end;padding-bottom:32px;gap:20px;flex-wrap:wrap}
+.hero .bot b{font-family:IT,IT,sans-serif;font-weight:800;font-style:normal;font-size:clamp(28px,4vw,52px);line-height:1;letter-spacing:-.02em}
+.hero .bot span{font:600 11px IT,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+section.s{padding:96px 0 0}
+.sh{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid #0a0a0a;padding-bottom:14px;margin-bottom:28px}
+.sh h2{font-weight:800;font-size:clamp(30px,4vw,52px);letter-spacing:-.035em;line-height:1}
+.sh span{font:600 11px IT,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#6e6e73}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.tile{aspect-ratio:1;border-radius:20px;position:relative;display:flex;align-items:center;justify-content:center}
+.tile .tm{width:46%}.tile .tm svg{display:block;width:100%}
+.tl{position:absolute;left:16px;bottom:14px;font:600 10px IT,sans-serif;letter-spacing:.16em;text-transform:uppercase;opacity:.7}
+.locks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:12px}
+.locks div.l{border-radius:20px;padding:56px 40px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.chips{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.chip i{display:block;aspect-ratio:1.3;border-radius:16px;border:1px solid rgba(0,0,0,.14)}
+.chip b{display:block;font-weight:600;font-size:15px;margin-top:10px}.chip span{font-family:JB,monospace;font-size:12px;color:#515154}
+.type{display:grid;grid-template-columns:1.3fr 1fr;gap:12px}
+.type .big{background:#fff;border-radius:20px;padding:40px;font-family:IT,IT,sans-serif;font-weight:800;font-style:normal;font-size:clamp(64px,10vw,150px);line-height:.9;letter-spacing:-.03em;overflow:hidden}
+.type .sm{background:#fff;border-radius:20px;padding:40px;line-height:1.55;color:#3a3a3c}
+.type .sm b{display:block;font-size:22px;color:#0a0a0a;margin-bottom:10px}
+.tg{display:grid;grid-template-columns:400px minmax(0,1fr);gap:40px;align-items:start}
+.phone{width:100%;max-width:380px;border-radius:44px;background:#0a0a0a;padding:12px;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+.tgh{display:flex;align-items:center;gap:12px;background:#fff;border-radius:32px 32px 0 0;padding:16px 16px 12px}
+.tgh .bk{font-size:30px;color:#2f80ed;line-height:1}.tgh img{width:40px;height:40px;border-radius:50%}
+.tgh b{display:block;font-size:16px}.tgh span{font-size:13px;color:#8a8a8a}
+.tgb{border-radius:0 0 32px 32px;padding:14px 12px 34px;display:flex;flex-direction:column;gap:8px;min-height:560px}
+.intro{background:#fff;border-radius:16px;overflow:hidden;font-size:13.5px;line-height:1.45}.intro img{width:100%;display:block}
+.intro .it{padding:12px 14px}.intro b{display:block;margin-bottom:4px}
+.msg{background:#fff;color:#0a0a0a;border-radius:16px 16px 16px 4px;padding:9px 12px;font-size:14px;line-height:1.4;max-width:86%;align-self:flex-start}
+.msg.me{background:#d9f3c4;border-radius:16px 16px 4px 16px;align-self:flex-end}
+.kbd{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:10px -6px -3px}
+.kbd span{background:rgba(0,0,0,.06);border-radius:8px;padding:8px;text-align:center;font-size:13px;font-weight:600}
+.msg.ph{padding:4px;max-width:70%}.msg.ph img{width:100%;display:block;border-radius:12px}.msg.ph p{padding:6px 8px 4px;font-size:13px}
+.assets{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.asset{background:#fff;border-radius:20px;padding:18px}.asset img{width:100%;display:block;border-radius:12px}
+.asset .round{width:52%;border-radius:50%;margin:8px auto}
+.asset b{display:block;margin-top:14px;font-size:15px}.asset span{display:block;color:#6e6e73;font-size:13px;line-height:1.5;margin-top:2px}
+.asset a{display:inline-flex;margin-top:12px;font:600 11px IT,sans-serif;letter-spacing:.14em;text-transform:uppercase;border:1px solid #0a0a0a;border-radius:999px;padding:12px 16px;min-height:44px;align-items:center}
+.asset a:hover{background:#0a0a0a;color:#fff}
+.steps{background:#fff;border-radius:20px;padding:24px 26px;font-size:14px;line-height:1.7;color:#3a3a3c}
+.steps b{color:#0a0a0a}
+.extra{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.ex{background:#fff;border-radius:20px;padding:18px;display:flex;flex-direction:column;min-width:0}
+.ex .vis{border-radius:12px;overflow:hidden;position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:300px}
+.ex img{width:100%;display:block}.ex b{display:block;margin-top:14px;font-size:15px}.ex span{color:#6e6e73;font-size:13px;line-height:1.5}
+.band{width:118%;height:58px;background:var(--pri);color:var(--on);transform:rotate(-8deg);display:flex;align-items:center;gap:22px;padding:0 20px;white-space:nowrap;overflow:hidden;box-shadow:0 10px 30px -10px rgba(0,0,0,.4)}
+.band .lm{width:30px;height:30px;flex:none}.band .lm svg{width:100%;height:100%}
+.band em{font-style:normal;font:600 12px IT,sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.8}
+.stamp{width:58%;transform:rotate(-14deg);opacity:.85;filter:url(#rough)}.stamp svg{width:100%;display:block}
+.site{display:grid;grid-template-columns:1fr 260px;gap:12px;align-items:start}
+.site a.sh2{display:block;border-radius:20px;overflow:hidden;background:#fff;border:1px solid #e5e5ea}
+.site img{width:100%;display:block}
+.cta{display:inline-flex;margin-top:18px;background:#0a0a0a;color:#fff;border-radius:999px;padding:16px 24px;font-weight:600;min-height:48px;align-items:center}
+footer{padding:96px 0 56px;display:flex;justify-content:space-between;gap:16px}
+.pv{font:600 11px IT,sans-serif;letter-spacing:.16em;text-transform:uppercase;border:1px solid #d2d2d7;border-radius:999px;padding:14px 18px}
+.pv:hover{background:#0a0a0a;color:#fff;border-color:#0a0a0a}
+@media(max-width:900px){.tiles{grid-template-columns:1fr 1fr}.locks,.type,.tg,.assets,.extra,.site{grid-template-columns:minmax(0,1fr)}.hero{min-height:0!important}.hero .mid{padding:56px 0}.ex .vis{min-height:260px}.chips{grid-template-columns:repeat(3,1fr)}
+.phone{margin:0 auto}.hero .lock{--s:.62!important}.locks div.l{padding:40px 20px}.locks .lock{--s:.5!important}section.s{padding-top:72px}}
+@media(max-width:420px){.hero .lock{--s:.5!important}.locks .lock{--s:.42!important}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence baseFrequency=".9" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter></svg>
+<div class="hero"><div class="w top"><a href="../">← Все 10</a><span>01 / 10 · Кольцо</span><a href="site.html">Сайт →</a></div>
+<div class="mid"><div class="lock" style="--s:1.25"><span class="lm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#ffffff" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#bcd0ff" stroke="#2f45d6" stroke-width="8"/></svg></span><span class="wm" style="font-family:IT,IT,sans-serif;font-weight:800;font-style:normal;color:#ffffff;letter-spacing:-.035em">KRUG</span></div></div>
+<div class="w bot"><b>Свои люди. Свои клубы.</b><span>Брендинг · Inter Tight 800</span></div></div>
+<div class="w">
+<section class="s"><div class="sh"><h2>Логотип</h2><span>знак + надпись</span></div>
+<div class="tiles"><div class="tile" style="background:#f3f2ed"><div class="tm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#111111" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#2f45d6" stroke="#f3f2ed" stroke-width="8"/></svg></div><span class="tl" style="color:#111111">На фоне</span></div><div class="tile" style="background:#2f45d6"><div class="tm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#ffffff" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#bcd0ff" stroke="#2f45d6" stroke-width="8"/></svg></div><span class="tl" style="color:#ffffff">Основной</span></div><div class="tile" style="background:#ffffff"><div class="tm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#0a0a0a" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#0a0a0a" stroke="#ffffff" stroke-width="8"/></svg></div><span class="tl" style="color:#0a0a0a">Монохром</span></div><div class="tile" style="background:#111111"><div class="tm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#ffffff" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#7f93ff" stroke="#111111" stroke-width="8"/></svg></div><span class="tl" style="color:#ffffff">Ночь</span></div></div>
+<div class="locks"><div class="l" style="background:#f3f2ed"><div class="lock" style="--s:0.7"><span class="lm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="108" r="66" fill="none" stroke="#111111" stroke-width="34"/><circle cx="100" cy="38" r="30" fill="#2f45d6" stroke="#f3f2ed" stroke-width="10"/></svg></span><span class="wm" style="font-family:IT,IT,sans-serif;font-weight:800;font-style:normal;color:#111111;letter-spacing:-.035em">KRUG</span></div></div><div class="l" style="background:#111111"><div class="lock" style="--s:0.7"><span class="lm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="108" r="66" fill="none" stroke="#ffffff" stroke-width="34"/><circle cx="100" cy="38" r="30" fill="#7f93ff" stroke="#111111" stroke-width="10"/></svg></span><span class="wm" style="font-family:IT,IT,sans-serif;font-weight:800;font-style:normal;color:#ffffff;letter-spacing:-.035em">KRUG</span></div></div></div></section>
+<section class="s"><div class="sh"><h2>Цвета</h2><span>без лайма и жёлтого</span></div><div class="chips"><div class="chip"><i style="background:#2f45d6"></i><b>Кобальт</b><span>#2F45D6</span></div><div class="chip"><i style="background:#f3f2ed"></i><b>Бумага</b><span>#F3F2ED</span></div><div class="chip"><i style="background:#111111"></i><b>Графит</b><span>#111111</span></div><div class="chip"><i style="background:#dfe4ff"></i><b>Лёд</b><span>#DFE4FF</span></div><div class="chip"><i style="background:#e6e6e3"></i><b>Серый</b><span>#E6E6E3</span></div></div></section>
+<section class="s"><div class="sh"><h2>Шрифт</h2><span>Inter Tight 800</span></div><div class="type"><div class="big">KRUG<br>Аа Бб 24</div>
+<div class="sm"><b>Inter Tight 800</b>Заголовки, логотип, ранги. Текст – Inter Tight 400. Капс с разрядкой – для подписей, как на билетах и браслетах. Кириллица и латиница в одном шрифте.</div></div></section>
+<section class="s"><div class="sh"><h2>Telegram-бот</h2><span>что реально меняется в боте</span></div>
+<div class="tg"><div class="phone"><div class="tgh"><a class="bk">‹</a><img src="avatar.png" alt=""><div><b>KRUG</b><span>бот</span></div></div>
+<div class="tgb" style="background:#f3f2ed">
+ <div class="intro"><img src="desc.png" alt=""><div class="it"><b>Что умеет этот бот?</b><p>KRUG – пропуск в клубы для своих. Афиша вечеринок, личный QR на входе, рейтинг, который открывает закрытые ночи.</p></div></div>
+ <div class="msg me">/start</div>
+ <div class="msg">Привет. Ты в KRUG.<br>Выбирай вечеринку – пришлю личный QR. Каждый визит поднимает твой ранг.
+  <div class="kbd"><span>Афиша</span><span>Мой пропуск</span><span>Рейтинг</span><span>Закрытые</span></div></div>
+ <div class="msg me">Мой пропуск</div>
+ <div class="msg ph"><img src="ticket.png" alt=""><p>Пятница, Склад 17. Покажи этот QR на входе.</p></div>
+</div></div><div class="assets">
+<div class="asset"><img class="round" src="avatar.png" alt="Аватар"><b>Аватар бота</b><span>640×640, Telegram обрежет в круг.</span><a href="avatar.png" download>Скачать PNG</a></div>
+<div class="asset"><img src="desc.png" alt="Картинка описания"><b>Картинка описания</b><span>640×360, видна до нажатия «Старт».</span><a href="desc.png" download>Скачать PNG</a></div>
+<div class="asset"><img src="ticket.png" alt="Билет"><b>Билет с QR</b><span>Картинка, которую бот присылает в чат. QR подставляется для каждого гостя.</span><a href="ticket.png" download>Скачать PNG</a></div>
+<div class="steps"><b>Как поставить в @BotFather:</b> /mybots → бот → Edit Bot → <b>Edit Botpic</b> (аватар), <b>Edit Description Picture</b> (картинка описания), <b>Edit Name</b> → «KRUG». Фон чата и цвет пузырей в Telegram выбирает сам пользователь – их бот не меняет.</div>
+</div></div></section>
+<section class="s"><div class="sh"><h2>Ещё</h2><span>сторис, браслет, штамп</span></div><div class="extra">
+<div class="ex"><div class="vis" style="background:#e5e5ea"><img src="story.png" alt="Сторис" style="width:62%;border-radius:10px"></div><b>Сторис-анонс</b><span>1080×1920, для Telegram и Instagram. <a href="story.png" download style="text-decoration:underline">PNG</a></span></div>
+<div class="ex"><div class="vis" style="background:#f3f2ed"><div class="band"><span class="lm"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><circle cx="100" cy="108" r="66" fill="none" stroke="#ffffff" stroke-width="34"/><circle cx="100" cy="38" r="30" fill="#bcd0ff" stroke="#2f45d6" stroke-width="10"/></svg></span><em>KRUG · свой · 12 визитов · KRUG · свой</em></div></div><b>Браслет на входе</b><span>Тканевый, цвет основного фона. Для гостей с рангом – другой цвет.</span></div>
+<div class="ex"><div class="vis" style="background:#efe3d6"><div class="stamp"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="KRUG"><circle cx="100" cy="104" r="68" fill="none" stroke="#2f45d6" stroke-width="26"/><circle cx="100" cy="36" r="22" fill="#2f45d6" stroke="#efe3d6" stroke-width="8"/></svg></div></div><b>Штамп на руку</b><span>Знак одним цветом – читается даже размазанный.</span></div>
+</div></section>
+<section class="s"><div class="sh"><h2>Сайт</h2><span>кобальтовый макет в этом стиле</span></div><div class="site">
+<a class="sh2" href="site.html"><img src="site.jpg" alt="Сайт – десктоп" loading="lazy"></a><a class="sh2" href="site.html"><img src="site_m.jpg" alt="Сайт – мобильный" loading="lazy"></a></div>
+<a class="cta" href="site.html">Открыть сайт KRUG 01</a></section>
+<footer><span></span><a class="pv" href="../02/">02 →</a></footer></div></body></html>
